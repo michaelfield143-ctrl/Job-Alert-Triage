@@ -1,0 +1,56 @@
+Privacy Policy for Job Alert Triage – LinkedIn Job Alert Automation
+Effective Date: December 11, 2025
+Last Updated: December 11 December 2025
+This Privacy Policy explains how Job Alert Triage (the “Extension”), a Chrome extension available on the Chrome Web Store, collects, uses, stores, and protects your information when you use the Extension to automatically read LinkedIn job alert emails, score job opportunities based on your CV/preferences, and append the results to a Google Sheet.
+1. Information We Collect
+When you install and use the Extension, we collect and process the following data only on your device and in your own accounts:
+a) Gmail / Google Account Data (via Google OAuth)
+The Extension requests the following limited OAuth scopes:
+https://www.googleapis.com/auth/gmail.readonly (to read only emails from LinkedIn containing job alerts)
+https://www.googleapis.com/auth/spreadsheets (to append scored jobs to your chosen Google Sheet)
+We can access:
+Subject lines, sender, date, and body/text content of emails that appear to be LinkedIn job alerts
+Your Google Sheets (only the specific sheet(s) you explicitly select)
+We do not request or receive access to your full Gmail inbox, contacts, drafts, sent mail, or any other Google services.
+b) Content from Your CV / Preferences
+You may upload or paste your CV/resume (PDF, DOCX, or plain text) or manually enter keywords, preferred locations, salary range, job titles, etc.
+This information is stored only in your browser’s local storage or IndexedDB and is never transmitted to our servers unless you explicitly enable cloud sync (see below).
+c) Scored Job Data
+Job title, company, location, job URL, salary (if present), and the relevance score calculated by the Extension.
+These results are written directly to the Google Sheet you specify.
+d) Analytics (Optional & Anonymized)
+If you opt-in, we collect anonymous usage statistics (e.g., number of jobs processed, extension version) via Plausible Analytics or a similar privacy-friendly service. No personal or identifiable data is sent.
+2. How We Use Your Information
+To identify LinkedIn job alert emails in your Gmail
+To extract job details and compare them against your CV and preferences
+To calculate a relevance score (1-5)
+To append the job and score to your chosen Google Sheet
+To improve the Extension (only with anonymized data if you opt-in)
+We do not sell, rent, or share your personal data with third parties for marketing or advertising purposes.
+3. Where Your Data Is Stored
+CV data and preferences: Stored locally in your browser (Chrome local storage / IndexedDB)
+Emails and job data: Processed temporarily in memory on your device only
+Scored results: Stored only in your own Google Sheet (which remains under your full control)
+No data is stored on our servers unless you explicitly enable an optional cloud-backup feature in a future version (which will require separate consent).
+4. Data Sharing and Disclosure
+We do not share your personal information with third parties except:
+With Google (when using Gmail and Google Sheets APIs under the scopes you explicitly grant)
+With sub-processors that help us operate the service (e.g., anonymized analytics provider), bound by strict confidentiality
+When required by law or to protect our rights
+5. Data Security
+All processing happens on your device
+Data in transit to Google APIs is encrypted using HTTPS
+We follow Chrome Web Store and Google API Services User Data Policy requirements
+6. Your Rights and Choices
+You can revoke the Extension’s access to Gmail and Google Sheets at any time via https://myaccount.google.com/permissions
+You can clear all local data by uninstalling the Extension or using the “Clear Data” button inside the Extension settings
+You can opt out of anonymous analytics at any time in the settings
+7. Children’s Privacy
+The Extension is not intended for use by children under 16 years of age. We do not knowingly collect personal data from children under 16.
+8. Changes to This Privacy Policy
+We may update this policy from time to time. We will notify you of material changes by posting the new policy here and updating the “Last Updated” date.
+9. Contact Us
+If you have questions about this Privacy Policy or our data practices, please contact:
+Email: [michaelfield143@gmail.com]
+Extension homepage / support: https://github.com/michaelfield143-ctrl/
+
